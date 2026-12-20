@@ -99,7 +99,7 @@ p { margin: 0; }
 .menu-btn[aria-expanded="true"] span:last-child { transform: rotate(-45deg); }
 
 /* Hero */
-.hero { padding: clamp(40px, 7vw, 90px) 0 clamp(40px, 6vw, 70px); overflow: hidden; background: radial-gradient(80% 70% at 72% 45%, hsl(354 60% 14% / .32), transparent 70%); }
+.hero { padding: clamp(24px, 4vw, 52px) 0 clamp(28px, 4.5vw, 52px); overflow: hidden; background: radial-gradient(80% 70% at 72% 45%, hsl(354 60% 14% / .32), transparent 70%); }
 .hero__inner { display: grid; grid-template-columns: 1fr 1.05fr; gap: 40px; align-items: center; }
 .hero__cta { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 32px; }
 .hero__price { margin-top: 22px; font-size: .92rem; color: var(--ink-3); }
@@ -153,10 +153,10 @@ p { margin: 0; }
 }
 .card:hover { transform: translateY(-6px); box-shadow: var(--shadow); border-color: hsl(240 6% 24%); }
 .card.is-hidden { display: none; }
-.card__tag { position: absolute; top: 34px; left: 34px; z-index: 2; font-size: .72rem; font-weight: 600; padding: 5px 10px; border-radius: 999px; background: hsl(354 76% 95%); color: hsl(354 76% 38%); box-shadow: 0 2px 8px hsl(0 0% 0% / .08); }
-.card__tag--dark { background: hsl(240 10% 10%); color: #fff; }
-.card__media { aspect-ratio: 1; border-radius: 16px; background: linear-gradient(180deg, hsl(240 10% 97%), hsl(240 8% 92%)); overflow: hidden; margin-bottom: 18px; }
-.card__media img { width: 100%; height: 100%; object-fit: cover; mix-blend-mode: multiply; transition: transform .6s var(--ease), opacity .25s; }
+.card__tag { position: absolute; top: 34px; left: 34px; z-index: 2; font-size: .72rem; font-weight: 600; padding: 5px 10px; border-radius: 999px; background: hsl(354 60% 18% / .92); color: hsl(354 90% 78%); border: 1px solid hsl(354 65% 32% / .5); backdrop-filter: blur(8px); }
+.card__tag--dark { background: var(--accent); color: #fff; border-color: transparent; }
+.card__media { aspect-ratio: 1; border-radius: 16px; background: hsl(240 10% 8%); overflow: hidden; margin-bottom: 18px; }
+.card__media img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s var(--ease), opacity .25s; }
 .card:hover .card__media img { transform: scale(1.05); }
 .card__media img.is-swapping { opacity: 0; }
 .card__colorname { font-size: .8rem; color: var(--ink-3); margin-top: 2px; min-height: 1.2em; }
